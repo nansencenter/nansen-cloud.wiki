@@ -4,7 +4,7 @@ Instructions for adding new data to nansen-cloud (relative to an installation DI
  cd $DIR  
  git clone https://github.com/nansencenter/nersc-vagrant  
  cd nersc-vagrant  
- vagrant up develop                    (but note only "vagrant up" on github's nersc-vagrant page)  
+ vagrant up develop                    (cf. only "vagrant up" on github's nersc-vagrant page)  
 
 2. Add some aliases to the virtual machine (optional; done inside the virtual machine)  
  vagrant ssh develop  
