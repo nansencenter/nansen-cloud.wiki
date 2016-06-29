@@ -1,0 +1,25 @@
+Instructions for adding new data to nansen-cloud
+
+1. Install nersc-vagrant, following https://github.com/nansencenter/nersc-vagrant  
+ git clone https://github.com/nansencenter/nersc-vagrant  
+ cd nersc-vagrant  
+ git checkout develop  
+ vagrant up develop  
+
+2. If failure occurs, following Alexsander's email of 2016-06-27 (and ignoring further warnings about data downloading)  
+ vagrant ssh develop  
+ conda install -c ioos proj.4=4.9.1  
+ exit  
+ vagrant provision develop  
+
+3. Use another subdir as a template  
+ cd vagrant/shared/develop_vm/nansen-cloud/nansencloud  
+ cp -r ingest_lance_buoys ingest_gnssr                      (then edit the new ingest_gnssr dir)  
+
+4. Add the APP to the list  
+ vi project/project/settings.py  
+ see list at INSTALLED_APPS  
+
+5. Perform a unit test or two  
+ python project/manage.py test nansencloud.ingest_lance_buoys  
+ python project/manage.py test nansencloud.ingest_gnssr  
