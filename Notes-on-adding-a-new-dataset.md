@@ -3,8 +3,7 @@ Instructions for adding new data to nansen-cloud
 1. Install nersc-vagrant, following https://github.com/nansencenter/nersc-vagrant  
  git clone https://github.com/nansencenter/nersc-vagrant  
  cd nersc-vagrant  
- vagrant up  
- git checkout develop  
+ vagrant up develop                    (but note only "vagrant up" on github's nersc-vagrant page)  
 
 2. If failure occurs, following Alexsander's email of 2016-06-27 (and ignoring further warnings about data downloading)  
  vagrant ssh develop  
