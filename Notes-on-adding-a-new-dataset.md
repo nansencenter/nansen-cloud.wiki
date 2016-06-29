@@ -13,10 +13,10 @@ Instructions for adding new data to nansen-cloud
  vi project/project/settings.py  
  see list at INSTALLED_APPS  
 
-4. Perform a unit test or two  
+4. Perform a unit test or two and a migration  
  python project/manage.py test nansencloud.ingest_lance_buoys  
  python project/manage.py test nansencloud.ingest_gnssr  
-
+ python project/manage.py makemigrations
 
 
 Notes: Failure no longer occurs after step 1, but when it did, following Alexsander's  
