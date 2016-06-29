@@ -6,8 +6,8 @@ Instructions for adding new data to nansen-cloud (relative to an installation DI
  cd nersc-vagrant  
  vagrant up develop                    (but note only "vagrant up" on github's nersc-vagrant page)  
 
-2. Add some aliases to the virtual machine  
- vagrant up develop  
+2. Add some aliases to the virtual machine (optional; done inside the virtual machine)  
+ vagrant ssh develop  
  vi .bashrc  
  alias   vib='vi ~/.bash_aliases'  
  alias   lst='ls --color=auto --indicator-style=none -al'  
@@ -15,21 +15,21 @@ Instructions for adding new data to nansen-cloud (relative to an installation DI
  alias    ls='ls --color=auto --indicator-style=none -aC'  
  alias  clid='cd /home/vagrant/shared/develop_vm/nansen-cloud; lst'  
  alias  clic='cd /home/vagrant/shared/develop_vm/nansen-cloud/nansencloud/ingest_gnssr; lst'  
- exit (leave both vi and the virtual machine)
+ exit (leave both vi and the virtual machine)  
 
-3. Use another subdir as the template for the new data (again outside the virtual machine)  
+3. Use an existing subdir as the template for adding new data (outside the virtual machine)  
  cd $DIR/nersc-vagrant/shared/develop_vm/nansen-cloud/nansencloud  
- cp -r ingest_lance_buoys ingest_gnssr  
- (then edit the new ingest_gnssr dir)  
+ cp -r ingest_lance_buoys ingest_yournewdata  
+ (then edit the files in ingest_yournewdata)  
 
-4. Add the new data to the list  
+4. Add the new data to the list (outside the virtual machine)  
  cd $DIR/nersc-vagrant/shared/develop_vm/nansen-cloud/project/project  
  vi settings.py  
- (and augment the list of INSTALLED_APPS)  
+ (and augment the list of INSTALLED_APPS with 'nansencloud.ingest_yournewdata',)  
 
-5. Perform a unit test or two and a migration (in the virtual machine)  
- vagrant up develop  
- cd $DIR/nersc-vagrant/shared/develop_vm/nansen-cloud/project  
+5. Perform a unit test or two and a migration (inside the virtual machine)  
+ vagrant ssh develop  
+ cd /vagrant/shared/develop_vm/nansen-cloud/project  
  python manage.py test nansencloud.ingest_lance_buoys  
  python manage.py test nansencloud.ingest_gnssr  
  python manage.py makemigrations  
