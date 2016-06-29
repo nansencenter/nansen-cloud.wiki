@@ -8,8 +8,7 @@ Instructions for adding new data to nansen-cloud (relative to an installation DI
 
 2. Add some aliases to the virtual machine  
  vagrant up develop  
- vi .bashrc
- /# for personal aliases  
+ vi .bashrc  
  alias   vib='vi ~/.bash_aliases'  
  alias   lst='ls --color=auto --indicator-style=none -al'  
  alias   lss='ls --color=auto --indicator-style=none -C'  
