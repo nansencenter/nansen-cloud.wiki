@@ -1,4 +1,4 @@
-Instructions for adding new data to nansen-cloud (relative to an installation DIR)
+Instructions for adding new data to nansen-cloud (relative to a nersc-vagrant installation DIR)
 
 1. Install nersc-vagrant, following https://github.com/nansencenter/nersc-vagrant  
  cd $DIR  
