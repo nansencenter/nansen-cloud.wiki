@@ -15,8 +15,8 @@ Instructions for adding new data to nansen-cloud (relative to a nersc-vagrant in
  alias    ls='ls --color=auto --indicator-style=none -aC'  
  alias  clic='cd /vagrant/shared/develop_vm/nansen-cloud/nansencloud/ingest_gnssr; lst'  
  alias  clid='cd /vagrant/shared/develop_vm/nansen-cloud; lst'  
- alias   iip='clid ; python project/manage.py shell'  
- alias   ipp='ipython'  
+ alias   ipp='clid ; python project/manage.py shell'  
+ alias   iip='ipython'  
  exit (leave both vi and the virtual machine)  
 
 3. Use an existing subdir as the template for adding new data (outside the virtual machine)  
