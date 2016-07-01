@@ -9,12 +9,13 @@ Instructions for adding new data to nansen-cloud (relative to a nersc-vagrant in
 2. Add some aliases to the virtual machine (optional; done inside the virtual machine)  
  vagrant ssh develop  
  vi .bashrc  
- alias   vib='vi ~/.bash_aliases'  
+ alias   vib='vi ~/.bashrc'  
  alias   lst='ls --color=auto --indicator-style=none -al'  
  alias   lss='ls --color=auto --indicator-style=none -C'  
  alias    ls='ls --color=auto --indicator-style=none -aC'  
- alias  clid='cd /home/vagrant/shared/develop_vm/nansen-cloud; lst'  
- alias  clic='cd /home/vagrant/shared/develop_vm/nansen-cloud/nansencloud/ingest_gnssr; lst'  
+ alias  clid='cd /vagrant/shared/develop_vm/nansen-cloud; lst'  
+ alias  clic='cd /vagrant/shared/develop_vm/nansen-cloud/nansencloud/ingest_gnssr; lst'  
+ alias   iip='ipython'  
  exit (leave both vi and the virtual machine)  
 
 3. Use an existing subdir as the template for adding new data (outside the virtual machine)  
