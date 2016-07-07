@@ -1,4 +1,4 @@
-Additional instructions for adding new data to nansen-cloud (see ingest_newdata branch)
+Additional instructions for adding new data to nansen-cloud (see ingest_gnssr branch)
 
 Failure to install (following 'vagrant up develop') no longer occurs, but when it did, following Alexsander's
 email of 2016-06-27 (and ignoring further warnings about data downloading), one can:  
